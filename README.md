@@ -7,10 +7,10 @@ Backend engineer building production Spring Boot systems: Java 21, Spring Boot, 
 - **Exploring:** Spring AI, vector search with pgvector, and microservices.
  
 ### Tech
-**Backend:** Java 21 · Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST APIs
-**Data:** PostgreSQL · Redis · Liquibase
-**Testing & quality:** JUnit 5 · Mockito · k6 · SonarQube
-**DevOps:** Docker · GitLab CI · GitHub Actions · Trivy
+- **Backend:** Java 21 · Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST APIs
+- **Data:** PostgreSQL · Redis · Liquibase
+- **Testing & quality:** JUnit 5 · Mockito · k6 · SonarQube
+- **DevOps:** Docker · GitLab CI · GitHub Actions · Trivy
  
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/anshthapliyal) · anshthapliyal@yahoo.com
